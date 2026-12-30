@@ -50,4 +50,4 @@ Backup integrity and access controls were tested through two independent lab exe
 - All five deliberate fault scenarios detected.
 - Consistent results across both test runs.
 
-Testing was conducted in a controlled Linux environment using generated test files. The scripts are intended for the included lab only.
+Testing was conducted in a controlled Linux environment to verify backup integrity, file permissions, and recovery consistency across both test runs.
