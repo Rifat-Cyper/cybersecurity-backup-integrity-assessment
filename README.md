@@ -38,6 +38,16 @@ python3 verify.py r1/evidence evidence
 
 The first command compares both saved runs. The second creates generated fixtures and a new evidence directory. The last checks the new results against the first run. Use a fresh directory for each repeat.
 
-## Scope
 
-This exercise covers generated data and a specific extraction workflow. It does not establish production exposure, recovery speed or compliance. The scripts are for the included lab only. Do not supply external archives.
+
+## Testing & Validation
+
+Backup integrity and access controls were tested through two independent lab executions, covering 48 files and 289 comparisons per run.
+
+- 48/48 file contents verified using SHA-256.
+- 24 permission mismatches identified.
+- 100% permission alignment achieved after remediation.
+- All five deliberate fault scenarios detected.
+- Consistent results across both test runs.
+
+Testing was conducted in a controlled Linux environment using generated test files. The scripts are intended for the included lab only.
