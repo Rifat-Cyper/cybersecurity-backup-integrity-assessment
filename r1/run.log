@@ -1,0 +1,14 @@
+RUN 2026-12-30T04:53:47+00:00 | Linux 3.12.16 | non-root | umask 0022
+BASELINE 48 files | 12 restricted | 12 read-only | 24 ordinary
+default        HOLD   | files 48 | match 24 | wider 12 | writable RO 12
+  month-01/restricted.csv  0600 -> 0644   write-open OPEN -> OPEN
+  month-01/approved.txt    0444 -> 0644   write-open DENIED -> OPEN
+corrected      ACCEPT | files 48 | match 48 | wider 0 | writable RO 0
+  month-01/restricted.csv  0600 -> 0600   write-open OPEN -> OPEN
+  month-01/approved.txt    0444 -> 0444   write-open DENIED -> DENIED
+modified       HOLD   | files 48 | match 47 | wider 0 | writable RO 0
+missing        HOLD   | files 47 | match 47 | wider 0 | writable RO 0
+extra          HOLD   | files 49 | match 48 | wider 0 | writable RO 0
+mode_drift     HOLD   | files 48 | match 47 | wider 1 | writable RO 0
+archive_change HOLD | archive digest mismatch | extraction skipped
+289 comparisons | 5/5 deliberate faults held

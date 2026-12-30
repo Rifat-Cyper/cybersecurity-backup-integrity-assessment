@@ -1,0 +1,8 @@
+case,archive,files,content_matches,mode_matches,wider_modes,writable_readonly,exact_matches,decision
+default,PASS,48,48,24,12,12,24,HOLD
+corrected,PASS,48,48,48,0,0,48,ACCEPT
+modified,PASS,48,47,48,0,0,47,HOLD
+missing,PASS,47,47,47,0,0,47,HOLD
+extra,PASS,49,48,48,0,0,48,HOLD
+mode_drift,PASS,48,48,47,1,0,47,HOLD
+archive_change,FAIL,-,-,-,-,-,-,HOLD
